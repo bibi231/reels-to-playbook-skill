@@ -1,0 +1,7 @@
+reels-work/
+*.mp4
+*.mp3
+*.jpg
+.env
+.env.*
+*.key
